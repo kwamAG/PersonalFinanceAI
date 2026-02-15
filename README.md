@@ -1,6 +1,6 @@
 # PersonalFinanceAI
 
-Simple shared Telegram finance agent for you and your wife.
+Simple shared Telegram finance agent for yall.
 
 ## Setup
 
