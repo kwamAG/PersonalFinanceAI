@@ -1,0 +1,24 @@
+{
+  "cash": 8500,
+  "investments": 42000,
+  "debt": 12000,
+  "income_monthly": 7400,
+  "expenses_monthly": 5200,
+  "accounts": {
+    "checking": 3100,
+    "high_yield_savings": 5400,
+    "brokerage": 28000,
+    "retirement_401k": 14000
+  },
+  "goals": [
+    "Build 6-month emergency fund",
+    "Pay off credit card debt in 9 months",
+    "Invest $1000 monthly into index funds"
+  ],
+  "constraints": [
+    "Risk tolerance: moderate",
+    "Keep at least $2500 in checking",
+    "No new debt"
+  ],
+  "notes": "I prefer simple automation and low-fee index funds."
+}
